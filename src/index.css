@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* SCANDINAVIAN PALETTE: Warm off-whites, beige tones, deep charcoal text */
+    --background: 40 25% 97%; /* #F9F8F4 - Soft warm off-white */
+    --foreground: 30 15% 15%; /* #2C2A27 - Deep warm charcoal for readable text */
+
+    --card: 0 0% 100%; /* Pure white for contrast against beige background */
+    --card-foreground: 30 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 15% 15%;
+
+    --primary: 262 83% 58%; /* Hypact Purple */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 168 76% 42%; /* Hypact Teal */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 40 15% 93%; /* #EFECE6 - Beige */
+    --muted-foreground: 30 10% 45%; /* #7A7670 - Taupe gray */
+
+    --accent: 262 70% 56%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 40 15% 90%; /* #E8E5DF */
+    --input: 40 15% 90%;
+    --ring: 262 83% 58%;
+
+    --radius: 1rem; /* Slightly softer radius for scandi feel */
+
+    /* HypAct brand gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(230 70% 55%) 40%, hsl(168 76% 42%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(40 25% 97%), #ffffff);
+    --gradient-text: linear-gradient(135deg, hsl(262 83% 58%), hsl(168 76% 42%));
+    
+    /* Elegant Scandi Shadows */
+    --shadow-xs: 0 1px 2px 0 rgb(44 42 39 / 0.04);
+    --shadow-sm: 0 2px 4px 0 rgb(44 42 39 / 0.05);
+    --shadow-card: 0 4px 12px -2px rgb(44 42 39 / 0.04), 0 8px 24px -4px rgb(44 42 39 / 0.03);
+    --shadow-card-hover: 0 12px 32px -4px rgb(44 42 39 / 0.06), 0 16px 48px -8px rgb(44 42 39 / 0.05);
+    --shadow-lg: 0 16px 48px -8px rgb(44 42 39 / 0.1);
+
+    --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    line-height: 1.6;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    color: hsl(30 20% 12%); /* Extremely dark brown/almost black */
+  }
+
+  ::selection {
+    background: hsl(262 83% 58% / 0.2);
+    color: hsl(262 83% 30%);
+  }
+}
+
+@layer components {
+  /* ─── Hero gradient ─── */
+  .hero-gradient {
+    /* Scandi hero: Very soft beige gradient instead of full dark/purple */
+    background: linear-gradient(135deg, hsl(40 30% 96%), hsl(30 20% 93%));
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .hero-gradient::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    /* Soft colorful orbs for brand presence while keeping it light */
+    background: radial-gradient(circle at 15% 15%, hsl(262 83% 75% / 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 85% 85%, hsl(168 76% 50% / 0.12) 0%, transparent 40%);
+    pointer-events: none;
+  }
+
+  /* ─── Gradient text ─── */
+  .text-gradient {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ─── Glassmorphism card ─── */
+  .card-glass {
+    background: hsl(0 0% 100% / 0.7);
+    backdrop-filter: blur(20px) saturate(1.2);
+    border: 1px solid hsl(40 15% 90% / 0.6);
+    border-radius: var(--radius);
+  }
+
+  /* ─── Elevated card with subtle gradient tint ─── */
+  .card-elevated {
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-card);
+    border-radius: var(--radius);
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .card-elevated:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-3px);
+    border-color: hsl(var(--primary) / 0.15);
+  }
+
+  /* ─── Section badge ─── */
+  .section-badge {
+    @apply inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-[0.1em];
+    background: hsl(40 20% 93%);
+    color: hsl(30 15% 20%);
+    border: 1px solid hsl(40 15% 88%);
+  }
+
+  /* ─── Phase cards (timeline) ─── */
+  .phase-card {
+    @apply p-6 rounded-[1.25rem] cursor-pointer;
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-sm);
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .phase-card:hover {
+    border-color: hsl(var(--primary) / 0.3);
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-4px);
+  }
+
+  /* ─── Tool cards ─── */
+  .tool-card {
+    @apply p-5 rounded-2xl cursor-pointer;
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-xs);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .tool-card:hover {
+    border-color: hsl(var(--primary) / 0.25);
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-3px);
+  }
+
+  /* ─── Filter buttons ─── */
+  .filter-btn {
+    @apply px-5 py-2.5 rounded-xl text-sm font-semibold;
+    background: hsl(var(--muted));
+    color: hsl(var(--muted-foreground));
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid transparent;
+  }
+  .filter-btn:hover {
+    background: hsl(0 0% 100%);
+    color: hsl(var(--foreground));
+    border-color: hsl(var(--border));
+    box-shadow: var(--shadow-sm);
+  }
+  .filter-btn.active {
+    background: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+    box-shadow: 0 4px 12px hsl(var(--primary) / 0.25);
+  }
+
+  /* ─── Floating cards ─── */
+  .floating-card {
+    @apply rounded-2xl p-4;
+    background: hsl(0 0% 100% / 0.85);
+    backdrop-filter: blur(16px) saturate(1.2);
+    border: 1px solid hsl(40 15% 90%);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+/* ─── Custom scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(40 20% 97%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(40 15% 85%);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(40 10% 75%);
+}
+
+*:focus-visible {
+  outline: 2px solid hsl(var(--primary) / 0.5);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
