@@ -24,21 +24,18 @@ const HeroSection = () => {
           Your complete strategic toolkit for a successful project
         </motion.div>
 
-        <motion.div
+        <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35, duration: 0.7, ease: [0.4, 0, 0.2, 1] }}
-          className="flex flex-col items-center justify-center mb-8"
+          className="text-5xl md:text-7xl lg:text-8xl font-extrabold mb-6 tracking-tight text-stone-900"
         >
-          <h1 className="text-7xl sm:text-8xl md:text-[10rem] lg:text-[12rem] font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-[#4285F4] to-emerald-500 leading-none">
-            HYPACT
-          </h1>
-          <div className="flex justify-between w-full max-w-[85%] md:max-w-[75%] lg:max-w-[80%] mt-4 md:mt-8 text-sm sm:text-xl md:text-2xl lg:text-3xl font-extrabold uppercase tracking-[0.2em] md:tracking-[0.5em]">
-            <span className="text-purple-600">HYPE</span>
-            <span className="text-teal-500">ACTION</span>
-            <span className="text-emerald-500">IMPACT</span>
-          </div>
-        </motion.div>
+          HypAct
+          <br />
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-teal-500">
+            ToolBox
+          </span>
+        </motion.h1>
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}

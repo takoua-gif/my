@@ -42,21 +42,19 @@ const Navbar = ({ onNavClick }: NavbarProps) => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
-        {/* Logo — 4x bigger */}
+        {/* Logo */}
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="flex items-center gap-4 group"
+          className="flex flex-col items-center justify-center group"
         >
-          <img
-            src="/logo.png"
-            alt="HypAct Logo"
-            className={`object-contain transition-all duration-300 ${scrolled ? "h-14" : "h-16 drop-shadow-sm"}`}
-          />
-          <span className={`font-heading text-lg font-extrabold tracking-wide uppercase transition-all duration-300`}>
-            <span className="text-purple-600">Hyp</span>
-            <span className="text-teal-600">Act</span>
-            <span className="text-stone-500 font-medium ml-1.5 text-sm">ToolBox</span>
-          </span>
+          <h1 className={`font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-[#4285F4] to-emerald-500 leading-none transition-all duration-300 ${scrolled ? "text-3xl" : "text-4xl"}`}>
+            HYPACT
+          </h1>
+          <div className="flex justify-between w-full mt-1 font-extrabold uppercase tracking-[0.2em] text-[0.45rem] sm:text-[0.55rem]">
+            <span className="text-purple-600">HYPE</span>
+            <span className="text-teal-500">ACTION</span>
+            <span className="text-emerald-500">IMPACT</span>
+          </div>
         </button>
 
         {/* Desktop Nav */}
