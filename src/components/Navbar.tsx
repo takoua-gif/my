@@ -73,6 +73,12 @@ const Navbar = ({ onNavClick }: NavbarProps) => {
             </button>
           ))}
           <a
+            href="/mentor"
+            className="ml-2 px-5 py-2.5 rounded-xl text-sm font-bold bg-stone-900 text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg flex items-center gap-2"
+          >
+            My Mentor ✨
+          </a>
+          <a
             href="#how-to-use"
             className="ml-2 px-6 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-purple-600 to-teal-500 text-white shadow-md shadow-purple-600/10 hover:shadow-lg hover:shadow-purple-600/20 transition-all duration-300 hover:scale-[1.02]"
           >

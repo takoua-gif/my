@@ -53,17 +53,17 @@ const HeroSection = () => {
           className="flex flex-col sm:flex-row gap-4 justify-center"
         >
           <a
+            href="/mentor"
+            className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl text-base font-bold transition-all duration-300 text-white bg-stone-900 shadow-xl shadow-stone-900/20 hover:shadow-2xl hover:shadow-stone-900/30 hover:-translate-y-0.5"
+          >
+            Launch My Mentor ✨
+          </a>
+          <a
             href="#how-to-use"
             className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl text-base font-bold transition-all duration-300 text-white bg-gradient-to-r from-purple-600 to-teal-500 shadow-md shadow-purple-600/15 hover:shadow-xl hover:shadow-purple-600/25 hover:-translate-y-0.5"
           >
-            Get Started
+            Explore Toolbox
             <ArrowDown size={18} className="group-hover:translate-y-0.5 transition-transform" />
-          </a>
-          <a
-            href="#timeline"
-            className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl text-base font-semibold transition-all duration-300 text-stone-700 bg-white border border-stone-200 hover:bg-stone-50 hover:border-stone-300 shadow-sm hover:shadow-md backdrop-blur-sm"
-          >
-            View Timeline
           </a>
         </motion.div>
 
