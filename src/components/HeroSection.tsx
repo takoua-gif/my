@@ -21,7 +21,7 @@ const HeroSection = () => {
           className="inline-flex items-center gap-2 px-5 py-2 rounded-full mb-8 text-sm font-semibold backdrop-blur-md bg-white/60 border border-stone-200/60 text-stone-700 shadow-sm"
         >
           <Sparkles size={14} className="text-purple-600" />
-          Your complete project strategy toolkit
+          Your complete strategic toolkit for a successful project
         </motion.div>
 
         <motion.h1
