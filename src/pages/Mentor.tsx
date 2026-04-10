@@ -15,14 +15,21 @@ const MENTOR_PHASES: AIPhaseStatus[] = [
 
 const Mentor = () => {
   const { projects, activeProjectId, setActiveProject, createProject, addMessage, updatePhase, addFile } = useMentorState();
-  const [isCreating, setIsCreating] = useState(projects.length === 0);
+  const [isCreating, setIsCreating] = useState(false);
   const [newProject, setNewProject] = useState({ name: "", clientCompany: "", industry: "", projectType: "" });
   const [chatInput, setChatInput] = useState("");
   const [isProcessing, setIsProcessing] = useState(false);
   
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  const activeProject = projects.find((p) => p.id === activeProjectId);
+  // Derive active project - if none selected but projects exist, default to the most recently updated one
+  let activeProject = projects.find((p) => p.id === activeProjectId);
+  if (!activeProject && projects.length > 0) {
+    activeProject = [...projects].sort((a, b) => b.lastUpdated - a.lastUpdated)[0];
+  }
+
+  // Force creation mode if absolutely no projects exist
+  const showCreateForm = isCreating || !activeProject;
 
   const handleCreateProject = (e: React.FormEvent) => {
     e.preventDefault();
@@ -88,18 +95,23 @@ const Mentor = () => {
     setChatInput("");
     setIsProcessing(true);
     
-    // Simulate
+    // Simulate AI response interpreting the query
     setTimeout(() => {
       addMessage(activeProject.id, {
         role: "assistant",
-        content: "Understood. Maintaining current hypothesis structure until further empirical validation.",
-        parsedJSON: {}
+        content: "",
+        parsedJSON: {
+          insight_summary: "The client’s context remains partially opaque. To formulate a robust recommendation, we must decouple symptoms from root causes.",
+          action_plan: [
+            { task: "Execute a Root Cause Analysis (5 Whys)", rationale: "To bypass superficial symptoms and identify the structural failure point." }
+          ]
+        }
       });
       setIsProcessing(false);
-    }, 1000);
+    }, 1200);
   };
 
-  if (isCreating || !activeProject) {
+  if (showCreateForm || !activeProject) {
     return (
       <div className="min-h-screen bg-stone-50 flex items-center justify-center p-6">
         <div className="max-w-md w-full bg-white rounded-3xl p-8 border border-stone-200 shadow-xl">
@@ -267,6 +279,11 @@ const Mentor = () => {
                                  </div>
                                ))}
                              </div>
+                           </div>
+                        )}
+                        {msg.content && !msg.parsedJSON?.insight_summary && !msg.parsedJSON?.action_plan && !msg.parsedJSON?.gaps && !msg.parsedJSON?.phase_status && (
+                           <div className="bg-white border border-stone-200 px-5 py-3.5 rounded-2xl shadow-sm inline-block">
+                              <p className="text-sm font-medium text-stone-700">{msg.content}</p>
                            </div>
                         )}
                       </>
