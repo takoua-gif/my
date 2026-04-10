@@ -100,10 +100,10 @@ const ToolsSection = forwardRef<ToolsSectionHandle>((_, ref) => {
       <section id="tools" className="py-24 px-6 bg-background">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <span className="section-badge mb-4">Tool Library</span>
-            <h2 className="text-4xl md:text-5xl font-bold mt-4 text-foreground">All Tools</h2>
+            <span className="section-badge mb-4">Strategic Repository</span>
+            <h2 className="text-4xl md:text-5xl font-bold mt-4 text-foreground">Framework Directory</h2>
             <p className="text-muted-foreground mt-4 max-w-2xl mx-auto text-lg">
-              Search, filter, and explore every tool in the HypAct ToolBox.
+              Search, filter, and deploy tactical frameworks to accelerate your initiative.
             </p>
           </div>
 

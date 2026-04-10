@@ -19,12 +19,12 @@ export const processPhases = [
 export const phases = [...projectPhases, ...processPhases];
 
 export const categories = [
-  { name: "Research Tools", description: "Discover user needs, market trends, and competitive landscapes with structured research methods.", color: "from-blue-500 to-cyan-400", dot: "bg-purple-500" },
-  { name: "Ideation Tools", description: "Spark creativity and generate innovative solutions through collaborative brainstorming techniques.", color: "from-purple-500 to-pink-400", dot: "bg-blue-500" },
-  { name: "Validation Tools", description: "Test your assumptions and validate ideas before committing resources to full development.", color: "from-green-500 to-emerald-400", dot: "bg-emerald-500" },
-  { name: "Planning Tools", description: "Structure your roadmap, set milestones, and create actionable strategic plans.", color: "from-orange-500 to-yellow-400", dot: "bg-orange-500" },
-  { name: "Team & Collaboration", description: "Build stronger teams, improve communication, and foster a culture of collaboration.", color: "from-pink-500 to-rose-400", dot: "bg-pink-500" },
-  { name: "Analytics & Insights", description: "Measure what matters, track progress, and make data-driven decisions.", color: "from-indigo-500 to-blue-400", dot: "bg-indigo-500" },
+  { name: "Research Tools", description: "Execute empirical market analysis and behavioral research to uncover structural pain points and competitive voids.", color: "from-blue-500 to-cyan-400", dot: "bg-purple-500" },
+  { name: "Ideation Tools", description: "Facilitate cross-functional innovation to systematically engineer viable, high-impact technical solutions.", color: "from-purple-500 to-pink-400", dot: "bg-blue-500" },
+  { name: "Validation Tools", description: "Mitigate execution risk by rigorously testing strategic assumptions through empirical user feedback and data.", color: "from-green-500 to-emerald-400", dot: "bg-emerald-500" },
+  { name: "Planning Tools", description: "Architect robust roadmaps, establish KPIs, and construct actionable frameworks for predictable delivery.", color: "from-orange-500 to-yellow-400", dot: "bg-orange-500" },
+  { name: "Team & Collaboration", description: "Optimize operational topologies, ensure stakeholder alignment, and enforce resilient communication protocols.", color: "from-pink-500 to-rose-400", dot: "bg-pink-500" },
+  { name: "Analytics & Insights", description: "Deploy advanced telemetry to quantify performance, track objective key results, and drive scalable growth.", color: "from-indigo-500 to-blue-400", dot: "bg-indigo-500" },
 ];
 
 export type ToolType = "Framework" | "Method" | "Technique" | "Activity" | "Template";

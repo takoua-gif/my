@@ -41,9 +41,9 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.6 }}
-          className="text-lg md:text-xl mb-12 max-w-2xl mx-auto leading-relaxed text-stone-600"
+          className="text-lg md:text-xl mb-12 max-w-3xl mx-auto leading-relaxed text-stone-600"
         >
-          Navigate any client project with the right tools at every phase. From framing the problem to scaling the solution — your team's complete playbook.
+          Orchestrate complex digital initiatives with strategic precision. Empower your cross-functional teams with battle-tested frameworks—from initial discovery and stakeholder alignment to post-launch scaling and value realization.
         </motion.p>
 
         <motion.div

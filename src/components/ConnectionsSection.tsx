@@ -120,7 +120,7 @@ const ConnectionsSection = ({ onToolClick }: ConnectionsSectionProps) => {
             transition={{ delay: 0.2 }}
             className="text-stone-500 mt-4 max-w-xl mx-auto text-lg"
           >
-            See how tools connect and flow into each other across your project.
+            Map the systemic dependencies between strategic frameworks to ensure seamless transitions across complex project lifecycles.
           </motion.p>
         </div>
 

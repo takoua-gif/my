@@ -37,7 +37,7 @@ const TimelineSection = ({ onPhaseClick }: TimelineSectionProps) => {
               Project Timeline
             </h2>
             <p className="text-gray-600 mt-4 max-w-2xl mx-auto text-lg">
-              The sequential phases of your project — from conception to scaling.
+              The critical path of enterprise project delivery—guiding cross-functional teams from ambiguity to scalable market impact.
             </p>
           </div>
 
