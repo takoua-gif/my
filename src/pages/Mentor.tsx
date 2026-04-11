@@ -78,7 +78,7 @@ const Mentor = () => {
             { task: "Schedule preliminary user interviews", rationale: "To gather empirical behavioral data." }
           ],
           recommended_tools: [
-            { name: "Risk Matrix", source: "HypAct", why_it_fits: "Due to missing executive mandate and diverse requirements.", how_to_use: "Map likelihood vs impact for stakeholder misalignment." },
+            { name: "Risk Matrix", source: "Veridion", why_it_fits: "Due to missing executive mandate and diverse requirements.", how_to_use: "Map likelihood vs impact for stakeholder misalignment." },
             { name: "MECE Issue Tree", source: "External", why_it_fits: "To structure the root causes of the UI friction cleanly.", how_to_use: "Start with the core problem: 'User retention dropped by 15%'. Branch into UX vs Technical vs Content." }
           ],
           next_phase_ready: false
@@ -119,7 +119,7 @@ const Mentor = () => {
             <ArrowLeft size={16} className="mr-2" /> Back to Dashboard
           </Link>
           <div className="mb-8">
-            <h1 className="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-[#4285F4] to-emerald-500 mb-2">My Mentor</h1>
+            <h1 className="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary/80 to-secondary mb-2">My Mentor</h1>
             <p className="text-stone-500 font-medium tracking-tight">Initialize a new consulting engagement workspace.</p>
           </div>
           
@@ -130,11 +130,11 @@ const Mentor = () => {
             </div>
             <div>
               <label className="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Client Company</label>
-              <input required value={newProject.clientCompany} onChange={e => setNewProject({...newProject, clientCompany: e.target.value})} className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500 transition-all font-medium" placeholder="E.g. Acme Corp" />
+              <input required value={newProject.clientCompany} onChange={e => setNewProject({...newProject, clientCompany: e.target.value})} className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all font-medium" placeholder="E.g. Acme Corp" />
             </div>
             <div>
               <label className="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">Industry</label>
-              <input value={newProject.industry} onChange={e => setNewProject({...newProject, industry: e.target.value})} className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500 transition-all font-medium" placeholder="E.g. FinTech" />
+              <input value={newProject.industry} onChange={e => setNewProject({...newProject, industry: e.target.value})} className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all font-medium" placeholder="E.g. FinTech" />
             </div>
             <button type="submit" className="w-full py-3.5 mt-2 bg-stone-900 hover:bg-stone-800 text-white font-bold rounded-xl shadow-lg transition-colors flex justify-center items-center gap-2">
               <PlusCircle size={20} /> Initialize Workspace
@@ -156,7 +156,7 @@ const Mentor = () => {
       <header className="h-16 border-b border-stone-200 bg-white flex items-center justify-between px-6 shrink-0">
         <div className="flex items-center gap-6">
           <Link to="/" className="flex flex-col">
-            <h1 className="font-black text-xl tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-emerald-500 leading-none">HYPACT</h1>
+            <h1 className="font-black text-xl tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary leading-none">VERIDION</h1>
             <span className="text-[0.45rem] font-extrabold uppercase tracking-[0.2em] text-stone-500 mt-0.5">Mentor Workspace</span>
           </Link>
           
@@ -247,10 +247,10 @@ const Mentor = () => {
                            </div>
                         )}
                         {msg.parsedJSON.insight_summary && (
-                           <div className="bg-purple-50 border border-purple-100 p-5 rounded-2xl shadow-sm">
+                           <div className="bg-primary/5 border border-primary/10 p-5 rounded-2xl shadow-sm">
                              <div className="flex items-start gap-2 mb-2">
-                               <div className="w-2 h-2 rounded-full bg-purple-500 mt-1.5" />
-                               <span className="text-xs font-bold uppercase tracking-wider text-purple-700">Strategic Insight</span>
+                               <div className="w-2 h-2 rounded-full bg-primary mt-1.5" />
+                               <span className="text-xs font-bold uppercase tracking-wider text-primary">Strategic Insight</span>
                              </div>
                              <p className="font-medium text-stone-800 text-sm leading-relaxed">{msg.parsedJSON.insight_summary}</p>
                            </div>
@@ -357,10 +357,10 @@ const Mentor = () => {
                  if (!latestMsgWithTools?.parsedJSON?.recommended_tools) return <p className="text-xs font-medium text-stone-400 italic">No exact framework recommended yet. Upload a brief to begin synthesis.</p>;
                  
                  return latestMsgWithTools.parsedJSON.recommended_tools.map((tool, i) => (
-                   <div key={i} className="bg-white border border-stone-200 rounded-xl p-4 shadow-sm group hover:border-purple-200 transition-colors cursor-pointer">
+                   <div key={i} className="bg-white border border-stone-200 rounded-xl p-4 shadow-sm group hover:border-primary/20 transition-colors cursor-pointer">
                       <div className="flex items-center justify-between mb-2">
                         <h4 className="text-sm font-bold text-stone-800">{tool.name}</h4>
-                        <span className="text-[9px] font-black uppercase tracking-widest text-purple-500 bg-purple-50 px-2 py-0.5 rounded-full">{tool.source}</span>
+                        <span className="text-[9px] font-black uppercase tracking-widest text-primary bg-primary/10 px-2 py-0.5 rounded-full">{tool.source}</span>
                       </div>
                       <p className="text-[11px] font-medium text-stone-500 leading-tight mb-2"><strong>Why:</strong> {tool.why_it_fits}</p>
                    </div>

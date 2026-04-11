@@ -100,7 +100,7 @@ export const useMentorState = create<MentorStore>()(
       },
     }),
     {
-      name: 'hypact-mentor-storage',
+      name: 'veridion-mentor-storage',
     }
   )
 );
