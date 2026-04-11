@@ -5,11 +5,12 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
           {/* Brand */}
           <div className="md:col-span-5">
-            <div className="flex flex-col items-start gap-1 mb-5">
-              <img src="/logo.png" alt="Veridion" className="h-12 w-auto object-contain brightness-0 invert opacity-90" />
-              <span className="text-[0.6rem] font-bold uppercase tracking-[0.4em] text-primary ml-1">
-                ToolBox
-              </span>
+            <div className="mb-5">
+              <img
+                src="/logo.png"
+                alt="Veridion"
+                className="h-14 w-auto object-contain brightness-0 invert opacity-90"
+              />
             </div>
             <p className="text-stone-300 text-sm leading-relaxed max-w-md">
               Your complete playbook for navigating any client project — from the first briefing to scaling the solution. Built for teams who build great things.
