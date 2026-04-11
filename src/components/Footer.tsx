@@ -5,12 +5,10 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
           {/* Brand */}
           <div className="md:col-span-5">
-            <div className="flex items-center gap-3 mb-5">
-              {/* Note: since background is dark charcoal, we still need brightness-0 invert so it's a white logo */}
-              <img src="/logo.png" alt="Veridion Logo" className="h-16 w-auto object-contain brightness-0 invert opacity-90" />
-              <span className="font-heading text-lg font-extrabold tracking-wide uppercase">
-                <span className="text-primary">Veridion</span>
-                <span className="text-stone-400 font-medium ml-1">ToolBox</span>
+            <div className="flex flex-col items-start gap-1 mb-5">
+              <img src="/logo.png" alt="Veridion" className="h-12 w-auto object-contain brightness-0 invert opacity-90" />
+              <span className="text-[0.6rem] font-bold uppercase tracking-[0.4em] text-primary ml-1">
+                ToolBox
               </span>
             </div>
             <p className="text-stone-300 text-sm leading-relaxed max-w-md">

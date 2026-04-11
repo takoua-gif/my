@@ -155,9 +155,9 @@ const Mentor = () => {
       {/* Top Bar */}
       <header className="h-16 border-b border-stone-200 bg-white flex items-center justify-between px-6 shrink-0">
         <div className="flex items-center gap-6">
-          <Link to="/" className="flex flex-col">
-            <h1 className="font-black text-xl tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary leading-none">VERIDION</h1>
-            <span className="text-[0.45rem] font-extrabold uppercase tracking-[0.2em] text-stone-500 mt-0.5">Mentor Workspace</span>
+          <Link to="/" className="flex flex-col items-start gap-1">
+            <img src="/logo.png" alt="Veridion" className="h-10 w-auto object-contain" />
+            <span className="text-[0.45rem] font-bold uppercase tracking-[0.2em] text-stone-500 ml-1">Mentor Workspace</span>
           </Link>
           
           <div className="h-6 w-px bg-stone-200" />

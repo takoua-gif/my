@@ -45,17 +45,12 @@ const Navbar = ({ onNavClick }: NavbarProps) => {
         {/* Logo */}
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="flex items-center gap-3 group"
+          className="flex flex-col items-start group"
         >
-          <img src="/logo.png" alt="Veridion Logo" className="h-10 w-auto object-contain" />
-          <div className="flex flex-col items-start leading-none">
-            <span className={`font-heading font-black tracking-wider transition-all duration-300 ${scrolled ? "text-xl" : "text-2xl"} text-stone-900`}>
-              VERIDION
-            </span>
-            <span className="text-[0.6rem] font-bold uppercase tracking-[0.15em] text-primary">
-              ToolBox
-            </span>
-          </div>
+          <img src="/logo.png" alt="Veridion" className={`transition-all duration-300 ${scrolled ? "h-8" : "h-11"} w-auto object-contain`} />
+          <span className="text-[0.6rem] font-bold uppercase tracking-[0.4em] text-primary mt-1.5 ml-1">
+            ToolBox
+          </span>
         </button>
 
         {/* Desktop Nav */}
