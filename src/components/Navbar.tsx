@@ -118,7 +118,7 @@ const Navbar = ({ onNavClick }: NavbarProps) => {
             <div className="border-t border-[#E8E5DF] mt-2 pt-2">
               <a
                 href="#how-to-use"
-                className="block w-full text-center px-4 py-3 rounded-xl text-sm font-bold bg-gradient-to-r from-purple-600 to-teal-500 text-white shadow-sm"
+                className="block w-full text-center px-4 py-3 rounded-xl text-sm font-bold bg-primary text-white shadow-sm"
               >
                 Get Started
               </a>
