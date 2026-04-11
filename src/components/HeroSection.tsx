@@ -20,7 +20,7 @@ const HeroSection = () => {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="inline-flex items-center gap-2 px-5 py-2 rounded-full mb-8 text-sm font-semibold backdrop-blur-md bg-white/60 border border-stone-200/60 text-stone-700 shadow-sm"
         >
-          <Sparkles size={14} className="text-purple-600" />
+          <Sparkles size={14} className="text-primary" />
           Your complete strategic toolkit for a successful project
         </motion.div>
 
@@ -30,9 +30,9 @@ const HeroSection = () => {
           transition={{ delay: 0.35, duration: 0.7, ease: [0.4, 0, 0.2, 1] }}
           className="text-5xl md:text-7xl lg:text-8xl font-extrabold mb-6 tracking-tight text-stone-900"
         >
-          HypAct
+          Veridion
           <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-teal-500">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
             ToolBox
           </span>
         </motion.h1>
@@ -60,7 +60,7 @@ const HeroSection = () => {
           </a>
           <a
             href="#how-to-use"
-            className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl text-base font-bold transition-all duration-300 text-white bg-gradient-to-r from-purple-600 to-teal-500 shadow-md shadow-purple-600/15 hover:shadow-xl hover:shadow-purple-600/25 hover:-translate-y-0.5"
+            className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl text-base font-bold transition-all duration-300 text-white bg-primary shadow-md shadow-primary/15 hover:shadow-xl hover:shadow-primary/25 hover:-translate-y-0.5"
           >
             Explore Toolbox
             <ArrowDown size={18} className="group-hover:translate-y-0.5 transition-transform" />

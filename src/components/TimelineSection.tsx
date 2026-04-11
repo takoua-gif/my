@@ -32,7 +32,7 @@ const TimelineSection = ({ onPhaseClick }: TimelineSectionProps) => {
         {/* A. PROJECT TIMELINE */}
         <div className="mb-24 relative">
           <div className="text-center mb-12">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-4">Primary Flow</span>
+            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-4">Primary Flow</span>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
               Project Timeline
             </h2>
@@ -70,8 +70,8 @@ const TimelineSection = ({ onPhaseClick }: TimelineSectionProps) => {
                 onClick={() => handlePhaseClick(phase.name)}
                 className={`flex-shrink-0 w-[240px] p-6 rounded-2xl cursor-pointer transition-all duration-300 text-left snap-start relative ${
                   selectedPhase === phase.name
-                    ? "bg-white border-2 border-purple-500 shadow-xl scale-105 z-10"
-                    : "bg-white border border-gray-200 hover:border-purple-300 hover:shadow-lg"
+                    ? "bg-white border-2 border-primary shadow-xl scale-105 z-10"
+                    : "bg-white border border-gray-200 hover:border-primary/40 hover:shadow-lg"
                 }`}
               >
                 <div className="absolute -top-3 left-6 bg-white px-2">
@@ -96,7 +96,7 @@ const TimelineSection = ({ onPhaseClick }: TimelineSectionProps) => {
             <div>
               <h2 className="text-3xl font-bold text-gray-800 flex items-center gap-3">
                 Process Timeline 
-                <span className="text-xs font-semibold px-3 py-1 rounded-full bg-purple-100 text-purple-700 uppercase tracking-wider">Parallel Layer</span>
+                <span className="text-xs font-semibold px-3 py-1 rounded-full bg-primary/10 text-primary uppercase tracking-wider">Parallel Layer</span>
               </h2>
               <p className="text-gray-500 mt-2 italic text-sm">
                 * These processes happen continuously throughout the entire project lifecycle.
@@ -119,8 +119,8 @@ const TimelineSection = ({ onPhaseClick }: TimelineSectionProps) => {
                 onClick={() => handlePhaseClick(phase.name)}
                 className={`flex-shrink-0 w-[240px] p-5 rounded-2xl cursor-pointer transition-all duration-300 text-left snap-start ${
                   selectedPhase === phase.name
-                    ? "bg-[#faf5ff] border-2 border-purple-400 shadow-md"
-                    : "bg-[#faf5ff]/60 border border-purple-100 hover:bg-[#faf5ff] hover:border-purple-300 hover:shadow-sm"
+                    ? "bg-primary/5 border-2 border-primary/40 shadow-md"
+                    : "bg-primary/[0.02] border border-primary/10 hover:bg-primary/5 hover:border-primary/30 hover:shadow-sm"
                 }`}
               >
                 <div className="flex items-center gap-3 mb-3">

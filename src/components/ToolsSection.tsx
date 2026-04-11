@@ -19,12 +19,12 @@ const levelColor = (level: string) => {
 };
 
 const categoryColor = (cat: string) => {
-  if (cat.includes("Research")) return "text-purple-600";
-  if (cat.includes("Ideation")) return "text-blue-600";
+  if (cat.includes("Research")) return "text-secondary";
+  if (cat.includes("Ideation")) return "text-primary";
   if (cat.includes("Validation")) return "text-emerald-600";
   if (cat.includes("Planning")) return "text-orange-600";
-  if (cat.includes("Team")) return "text-pink-600";
-  if (cat.includes("Analytics")) return "text-indigo-600";
+  if (cat.includes("Team")) return "text-rose-600";
+  if (cat.includes("Analytics")) return "text-stone-600";
   return "text-primary";
 };
 

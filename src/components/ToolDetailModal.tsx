@@ -38,19 +38,19 @@ const ToolDetailModal = ({ tool, onClose, onPhaseClick }: ToolDetailModalProps) 
           {/* Close button */}
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-gray-500 hover:text-gray-900 hover:bg-black/5 transition-colors z-20 focus:outline-none focus:ring-2 focus:ring-purple-500"
+            className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-gray-500 hover:text-gray-900 hover:bg-black/5 transition-colors z-20 focus:outline-none focus:ring-2 focus:ring-primary"
           >
             <X size={20} />
           </button>
 
           {/* Header Section */}
-          <div className="bg-purple-50 p-6 sm:p-8 rounded-t-2xl">
+          <div className="bg-primary/5 p-6 sm:p-8 rounded-t-2xl">
             {/* Tags */}
             <div className="flex flex-wrap items-center gap-2 mb-4">
-              <span className="text-xs font-semibold px-2.5 py-1 text-purple-700 bg-purple-100 rounded">
+              <span className="text-xs font-semibold px-2.5 py-1 text-primary bg-primary/10 rounded">
                 {tool.category}
               </span>
-              <span className="text-xs font-semibold px-2.5 py-1 text-teal-700 bg-teal-100 rounded">
+              <span className="text-xs font-semibold px-2.5 py-1 text-secondary bg-secondary/10 rounded">
                 {tool.level}
               </span>
               <span className="text-xs font-semibold px-2.5 py-1 text-gray-700 bg-gray-200 rounded">
@@ -61,16 +61,16 @@ const ToolDetailModal = ({ tool, onClose, onPhaseClick }: ToolDetailModalProps) 
             <h2 className="text-3xl font-bold text-gray-900 mb-6">{tool.name}</h2>
 
             {/* Visual Example (Image) */}
-            <div className="w-full h-48 sm:h-64 rounded-xl overflow-hidden bg-white border border-purple-100 shadow-sm relative group flex items-center justify-center">
+            <div className="w-full h-48 sm:h-64 rounded-xl overflow-hidden bg-white border border-primary/10 shadow-sm relative group flex items-center justify-center">
               {tool.imageUrl ? (
                 <img src={tool.imageUrl} alt={`${tool.name} Example`} className="w-full h-full object-cover" />
               ) : (
-                <div className="w-full h-full bg-gradient-to-br from-purple-100 to-teal-50 flex flex-col items-center justify-center text-center p-6">
+                <div className="w-full h-full bg-gradient-to-br from-primary/5 to-secondary/5 flex flex-col items-center justify-center text-center p-6">
                   <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center shadow-sm mb-3">
                     <span className="text-xl">🖼️</span>
                   </div>
-                  <p className="text-sm font-semibold text-purple-900">Example Template: {tool.name}</p>
-                  <p className="text-xs text-purple-600/70 mt-1">Placeholder for visual use-case</p>
+                  <p className="text-sm font-semibold text-stone-900">Example Template: {tool.name}</p>
+                  <p className="text-xs text-stone-500 mt-1">Placeholder for visual use-case</p>
                 </div>
               )}
             </div>
@@ -104,7 +104,7 @@ const ToolDetailModal = ({ tool, onClose, onPhaseClick }: ToolDetailModalProps) 
               <ol className="space-y-4">
                 {tool.howToUse.map((step, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-700">
-                    <span className="w-6 h-6 rounded-full bg-purple-500 text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">
+                    <span className="w-6 h-6 rounded-full bg-primary text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">
                       {i + 1}
                     </span>
                     <span className="pt-0.5 leading-relaxed">{step}</span>
@@ -145,11 +145,11 @@ const ToolDetailModal = ({ tool, onClose, onPhaseClick }: ToolDetailModalProps) 
             </div>
 
             {/* Pro Tips */}
-            <div className="rounded-xl bg-purple-50 border border-purple-100 p-5 mt-2">
-              <h3 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-purple-700 mb-2">
+            <div className="rounded-xl bg-primary/5 border border-primary/10 p-5 mt-2">
+              <h3 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-primary mb-2">
                 💡 Pro Tips
               </h3>
-              <p className="text-purple-900/80 leading-relaxed text-sm">{tool.proTip}</p>
+              <p className="text-stone-700 leading-relaxed text-sm">{tool.proTip}</p>
             </div>
           </div>
         </motion.div>

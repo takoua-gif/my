@@ -8,7 +8,7 @@ const scenario = {
   steps: [
     {
       phase: "Direction & Framing",
-      color: "from-purple-500 to-purple-600",
+      color: "from-secondary to-stone-900",
       description: "Your firm is tasked with overhauling a legacy mobile banking platform. Before committing significant capital to development, you must secure executive alignment and define true North.",
       tools: ["Lean Canvas", "SWOT Analysis", "Risk Matrix", "Stakeholder Mapping"],
       outcome: "A bulletproof business case, aligned C-suite sponsors, and a clear risk mitigation strategy preventing scope creep.",
@@ -29,7 +29,7 @@ const scenario = {
     },
     {
       phase: "Validation & Testing",
-      color: "from-emerald-500 to-teal-600",
+      color: "from-primary to-primary/80",
       description: "You bypass the risk of over-engineering by creating lightweight interactions. Real-world target demographics are engaged to validate logic flow and interface intuitiveness.",
       tools: ["Prototyping", "User Testing", "A/B Testing", "Feedback Grid"],
       outcome: "De-risked prototypes backed by objective behavioral data, providing the green light for full execution.",
@@ -107,7 +107,7 @@ const ScenarioSection = () => {
               <h4 className="text-xs font-bold text-stone-400 uppercase tracking-[0.15em] mb-4">Tools You Would Use</h4>
               <div className="flex flex-wrap gap-3 mb-8">
                 {step.tools.map((tool) => (
-                  <span key={tool} className="px-4 py-2 rounded-xl bg-stone-50 text-stone-700 font-semibold text-sm border border-stone-200 hover:bg-purple-50 hover:border-purple-200 hover:text-purple-700 transition-colors cursor-default">
+                  <span key={tool} className="px-4 py-2 rounded-xl bg-stone-50 text-stone-700 font-semibold text-sm border border-stone-200 hover:bg-primary/5 hover:border-primary/20 hover:text-primary transition-colors cursor-default">
                     {tool}
                   </span>
                 ))}
@@ -142,7 +142,7 @@ const ScenarioSection = () => {
         {/* Process Note */}
         <div className="mt-10 p-6 rounded-2xl bg-[#FCFBF8] border border-stone-200 text-center shadow-sm">
           <p className="text-stone-600 font-semibold text-sm">
-            ♻️ Throughout all phases, the <strong className="text-purple-600">Process Timeline</strong> tools run in parallel: Team Canvas, RACI Matrix, Stakeholder Mapping, Daily Stand-ups, Retrospectives, Communication Plan, and Lessons Learned.
+            ♻️ Throughout all phases, the <strong className="text-primary">Process Timeline</strong> tools run in parallel: Team Canvas, RACI Matrix, Stakeholder Mapping, Daily Stand-ups, Retrospectives, Communication Plan, and Lessons Learned.
           </p>
         </div>
       </div>

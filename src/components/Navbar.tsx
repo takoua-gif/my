@@ -45,15 +45,16 @@ const Navbar = ({ onNavClick }: NavbarProps) => {
         {/* Logo */}
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="flex flex-col items-center justify-center group"
+          className="flex items-center gap-3 group"
         >
-          <h1 className={`font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-[#4285F4] to-emerald-500 leading-none transition-all duration-300 ${scrolled ? "text-3xl" : "text-4xl"}`}>
-            HYPACT
-          </h1>
-          <div className="flex justify-between w-full mt-1 font-extrabold uppercase tracking-[0.2em] text-[0.45rem] sm:text-[0.55rem]">
-            <span className="text-purple-600">HYPE</span>
-            <span className="text-teal-500">ACTION</span>
-            <span className="text-emerald-500">IMPACT</span>
+          <img src="/logo.png" alt="Veridion Logo" className="h-10 w-auto object-contain" />
+          <div className="flex flex-col items-start leading-none">
+            <span className={`font-heading font-black tracking-wider transition-all duration-300 ${scrolled ? "text-xl" : "text-2xl"} text-stone-900`}>
+              VERIDION
+            </span>
+            <span className="text-[0.6rem] font-bold uppercase tracking-[0.15em] text-primary">
+              ToolBox
+            </span>
           </div>
         </button>
 
@@ -80,7 +81,7 @@ const Navbar = ({ onNavClick }: NavbarProps) => {
           </a>
           <a
             href="#how-to-use"
-            className="ml-2 px-6 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-purple-600 to-teal-500 text-white shadow-md shadow-purple-600/10 hover:shadow-lg hover:shadow-purple-600/20 transition-all duration-300 hover:scale-[1.02]"
+            className="ml-2 px-6 py-2.5 rounded-xl text-sm font-bold bg-primary text-white shadow-md shadow-primary/10 hover:shadow-lg hover:shadow-primary/20 transition-all duration-300 hover:scale-[1.02]"
           >
             Get Started
           </a>

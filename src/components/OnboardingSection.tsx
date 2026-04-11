@@ -6,28 +6,28 @@ const steps = [
     title: "Start with the Timeline",
     description: "Identify where you are in your project. Use the Project Timeline to find your current phase and discover the right tools.",
     icon: "🧭",
-    color: "bg-purple-100 text-purple-700 border border-purple-200",
+    color: "bg-primary/10 text-primary border border-primary/20",
   },
   {
     number: "02",
     title: "Pick the Right Tools",
     description: "Each phase has specific tools. Click any to see what it is, when and how to use it, and why it matters.",
     icon: "🛠️",
-    color: "bg-blue-100 text-blue-700 border border-blue-200",
+    color: "bg-secondary/10 text-secondary border border-secondary/20",
   },
   {
     number: "03",
     title: "Follow the System Flows",
     description: "Tools don't work in isolation. The Connections section shows how tools feed into each other across your project.",
     icon: "🔗",
-    color: "bg-teal-100 text-teal-700 border border-teal-200",
+    color: "bg-primary/10 text-primary border border-primary/20",
   },
   {
     number: "04",
     title: "Run the Parallel Processes",
     description: "Team development, stakeholder management, and communication happen continuously alongside your project phases.",
     icon: "🔁",
-    color: "bg-amber-100 text-amber-700 border border-amber-200",
+    color: "bg-secondary/10 text-secondary border border-secondary/20",
   },
 ];
 
@@ -52,7 +52,7 @@ const OnboardingSection = () => {
             className="text-4xl md:text-5xl font-extrabold text-stone-900"
           >
             How to Use This{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-teal-500">ToolBox</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">ToolBox</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 15 }}
@@ -73,7 +73,7 @@ const OnboardingSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1, duration: 0.5 }}
-              className="group relative bg-[#FFFFFF] rounded-2xl p-7 border border-[#E8E5DF] hover:border-purple-200 hover:shadow-lg transition-all duration-400"
+              className="group relative bg-[#FFFFFF] rounded-2xl p-7 border border-[#E8E5DF] hover:border-primary/20 hover:shadow-lg transition-all duration-400"
             >
               <div className="flex items-start gap-5">
                 <div className={`flex-shrink-0 w-12 h-12 rounded-xl flex items-center justify-center text-sm font-black shadow-sm ${step.color}`}>

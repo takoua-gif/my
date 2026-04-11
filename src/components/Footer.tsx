@@ -7,10 +7,9 @@ const Footer = () => {
           <div className="md:col-span-5">
             <div className="flex items-center gap-3 mb-5">
               {/* Note: since background is dark charcoal, we still need brightness-0 invert so it's a white logo */}
-              <img src="/logo.png" alt="HypAct Logo" className="h-16 w-auto object-contain brightness-0 invert opacity-90" />
+              <img src="/logo.png" alt="Veridion Logo" className="h-16 w-auto object-contain brightness-0 invert opacity-90" />
               <span className="font-heading text-lg font-extrabold tracking-wide uppercase">
-                <span className="text-purple-400">Hyp</span>
-                <span className="text-teal-400">Act</span>
+                <span className="text-primary">Veridion</span>
                 <span className="text-stone-400 font-medium ml-1">ToolBox</span>
               </span>
             </div>
@@ -46,7 +45,7 @@ const Footer = () => {
           <div className="md:col-span-4">
             <h4 className="text-xs font-bold uppercase tracking-[0.15em] text-stone-400 mb-5">About This Project</h4>
             <p className="text-sm text-stone-300 leading-relaxed mb-4">
-              HypAct ToolBox is a strategic project management resource designed to help teams navigate the full lifecycle of modern projects with proven tools, frameworks, and methods.
+              Veridion ToolBox is a strategic project management resource designed to help teams navigate the full lifecycle of modern projects with proven tools, frameworks, and methods.
             </p>
             <p className="text-sm text-stone-400">
               Every tool includes what it is, when to use it, how to apply it step-by-step, why it matters, and expert tips.
@@ -56,7 +55,7 @@ const Footer = () => {
 
         <div className="border-t border-stone-700/50 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-stone-400">
-            © {new Date().getFullYear()} HypAct ToolBox — A team project for strategic project management.
+            © {new Date().getFullYear()} Veridion ToolBox — Strategic project management excellence.
           </p>
           <div className="flex items-center gap-2 text-xs text-stone-400">
             <span className="w-1.5 h-1.5 rounded-full bg-teal-400 animate-pulse" />

@@ -7,40 +7,40 @@
 @layer base {
   :root {
     /* SCANDINAVIAN PALETTE: Warm off-whites, beige tones, deep charcoal text */
-    --background: 40 25% 97%; /* #F9F8F4 - Soft warm off-white */
-    --foreground: 30 15% 15%; /* #2C2A27 - Deep warm charcoal for readable text */
+    --background: 40 10% 98%;
+    --foreground: 208 20% 12%;
 
-    --card: 0 0% 100%; /* Pure white for contrast against beige background */
-    --card-foreground: 30 15% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 208 20% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 30 15% 15%;
+    --popover-foreground: 208 20% 12%;
 
-    --primary: 262 83% 58%; /* Hypact Purple */
+    --primary: 36 35% 45%; /* Veridion Bronze */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 168 76% 42%; /* Hypact Teal */
+    --secondary: 208 15% 35%; /* Veridion Slate */
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 40 15% 93%; /* #EFECE6 - Beige */
-    --muted-foreground: 30 10% 45%; /* #7A7670 - Taupe gray */
+    --muted: 40 10% 94%;
+    --muted-foreground: 208 10% 45%;
 
-    --accent: 262 70% 56%;
+    --accent: 36 40% 55%;
     --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
 
-    --border: 40 15% 90%; /* #E8E5DF */
-    --input: 40 15% 90%;
-    --ring: 262 83% 58%;
+    --border: 40 10% 88%;
+    --input: 40 10% 88%;
+    --ring: 36 35% 45%;
 
     --radius: 1rem; /* Slightly softer radius for scandi feel */
 
-    /* HypAct brand gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(230 70% 55%) 40%, hsl(168 76% 42%) 100%);
-    --gradient-card: linear-gradient(135deg, hsl(40 25% 97%), #ffffff);
-    --gradient-text: linear-gradient(135deg, hsl(262 83% 58%), hsl(168 76% 42%));
+    /* Veridion brand gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(208 25% 18%), hsl(208 30% 12%));
+    --gradient-card: linear-gradient(135deg, hsl(36 35% 45% / 0.08), hsl(208 15% 35% / 0.05));
+    --gradient-text: linear-gradient(135deg, hsl(36 35% 55%), hsl(36 35% 35%));
     
     /* Elegant Scandi Shadows */
     --shadow-xs: 0 1px 2px 0 rgb(44 42 39 / 0.04);
